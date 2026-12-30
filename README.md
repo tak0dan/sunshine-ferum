@@ -8,6 +8,6 @@ It is not a source repository of the tools; the packages are built from the Suns
 * Open to every Arch-based Sun, **off by default** on all of them except Ferruginea: `sudo sunshine-repo ferum enable` (`--dry-run` shows the section first).
 * Order in pacman.conf is per Sun and decided by data (first repository wins): Ferruginea `[sunshine-ferum]`, `[sunshine-sangvine]`, `[sunshine]`; Sangvinius `[sunshine-sangvine]`, `[sunshine-ferum]`, `[sunshine]`; every other Sun `[sunshine]`, `[sunshine-ferum]`, `[sunshine-sangvine]`.
 * A package here never replaces an original by name: the originals stay installed and keep working; the Rust versions are switched on per user with `sunshine-alternatives`-style switches (see `docs/FERRUGINEA.md` in SunshineOS).
-* Status: alpha.
+* Status: alpha. Published and signed in release `repo-ferum-2026d`: `sunshine-clock-rust`, `sunshine-conflicts-rust`, `sunshine-update-space-rust`, `sunshine-prompt-rust`, `sunshine-rust-switch` and the meta package `sunshine-ferum-tools`. Nothing here has been installed on a Sun in a virtual machine yet.
 
 Design: <https://github.com/tak0dan/SunshineOS/blob/main/docs/REPOSITORIES.md>. Licence: GPL-3.0-or-later.
